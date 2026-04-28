@@ -11,3 +11,6 @@ wheels/
 
 # IPYNB CHECKPOINTS
 .ipynb_checkpoints
+
+# PROCESSED DATASETS
+*_processed.csv
